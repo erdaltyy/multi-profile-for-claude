@@ -78,6 +78,15 @@ The app has no servers, analytics or ads, and makes no internet connections of i
 - Claude has no official interface for this. An update to Claude Desktop can break the usage display or the labels.
 - Deleting a profile moves its folder to the Recycle Bin. Uninstalling the app keeps your profiles.
 
+## Responsibility
+
+You use this app at your own responsibility.
+
+- Use only your own Claude account and don't let others use it. The app shows which profile still has quota, but that is not permission to use someone else's account.
+- Follow [Anthropic's terms](https://www.anthropic.com/legal/consumer-terms) and your workplace's rules. On a work computer, get permission before installing it.
+- Whoever sets up the shared computer decides whether a PIN is enough for the data on it.
+- The app comes without any warranty. To the extent the law allows, Kodpen and the contributors are not liable for data loss, account restrictions or other damage. See the [license](LICENSE).
+
 ## License
 
 [MIT](LICENSE)

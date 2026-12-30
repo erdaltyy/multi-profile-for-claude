@@ -76,6 +76,15 @@ Uygulamanın sunucusu, kullanım ölçümü ya da reklamı yoktur, kendisi inter
 - Claude'un bunun için resmi bir arayüzü yok. Claude güncellenince kota gösterimi ya da adlar bozulabilir.
 - Silinen profilin klasörü Geri Dönüşüm Kutusu'na taşınır. Uygulama kaldırılınca profillerin kalır.
 
+## Sorumluluk
+
+Uygulamayı kullanmanın sorumluluğu kullanana aittir.
+
+- Yalnızca kendi Claude hesabını kullan, başkasına kullandırma. Uygulama hangi profilde kota kaldığını gösterir, bu başkasının hesabını kullanma izni değildir.
+- [Anthropic'in koşullarına](https://www.anthropic.com/legal/consumer-terms) ve iş yerinin kurallarına uy. İş bilgisayarına kurmadan önce izin al.
+- PIN'in o bilgisayardaki veriler için yeterli olup olmadığına ortak bilgisayarı kuran kişi karar verir.
+- Uygulama hiçbir garanti vermeden sunulur. Yasaların izin verdiği ölçüde Kodpen ve katkıda bulunanlar veri kaybından, hesap kısıtlamalarından ya da başka zararlardan sorumlu değildir. Ayrıntı [lisansta](LICENSE).
+
 ## Lisans
 
 [MIT](LICENSE)
