@@ -1,0 +1,6 @@
+*.exe
+*.eski
+/cikti/
+# Yalnızca yerelde kalan mağaza dosyaları
+/magaza/
+/paketle.ps1
