@@ -2,7 +2,9 @@
 
 [English](README.md)
 
-Aynı bilgisayarı paylaşanlar için küçük bir Windows uygulaması. Herkes kendi Claude masaüstünü kendi oturumuyla aynı anda açık tutar, kimsenin oturumu kapatması gerekmez.
+Ortak bilgisayarlar için ayrı Claude masaüstü profilleri.
+
+Bazı iş yerlerinde vardiyalı çalışılır ve herkesin kendi bilgisayarı olmaz, aynı bilgisayar elden ele geçer. Bu küçük Windows uygulaması herkese kendi oturumu, sohbetleri ve ayarlarıyla ayrı bir Claude profili verir. Vardiya değişince kimsenin oturumu kapatması gerekmez. Her profil PIN ile kilitlenebilir.
 
 > **Resmi değildir.** Kodpen tarafından yapıldı. Anthropic tarafından yapılmadı, onaylanmadı ve desteklenmiyor. Claude, Anthropic'in ticari markasıdır.
 > Herkesin kendi Claude hesabı olmalı ve yalnızca onu kullanmalı. [Anthropic'in koşullarına](https://www.anthropic.com/legal/consumer-terms) uymak kullanıcının sorumluluğundadır.
@@ -11,7 +13,9 @@ Aynı bilgisayarı paylaşanlar için küçük bir Windows uygulaması. Herkes k
 
 ## Neler yapar
 
-- Birden fazla Claude profilini aynı anda açar. Oturum, sohbetler ve Claude Code ayarları ayrıdır
+- Herkese ayrı bir profil verir. Oturum, sohbetler ve Claude Code ayarları ayrıdır
+- PIN koyduysan, kapalı bir profil bu uygulamadan açılırken PIN sorar
+- Birden fazla profili aynı anda açık tutabilir, örneğin vardiyalar çakıştığında
 - Her profilin 5 saatlik ve haftalık kullanımını, yenilenme zamanını ve planını gösterir
 - Kota azalınca veya yenilenince haber verir, müsait olan profili söyler
 - Küçük görünümde her profil tek satırdır
@@ -19,8 +23,11 @@ Aynı bilgisayarı paylaşanlar için küçük bir Windows uygulaması. Herkes k
 - Açık Claude pencerelerini yan yana dizer
 - Ctrl+Alt+F1, F2… ile profil açar
 - İzin verirsen profil adını Claude'un saatin yanındaki simgesine, pencere başlığına ve alt bardaki düğmesine yazar
-- İstersen kapalı bir profil bu uygulamadan açılırken PIN sorar
 - Türkçe ve İngilizce
+
+## Vardiya biterken
+
+Ayrılırken Claude'undan çık. PIN yalnızca profil kapalıyken sorulur, penceresi açık kalan profilde sorulmaz. Profilin Windows'a kurulu olan Claude ise Başlat menüsünden de açılabilir, orada PIN sorulmaz. PIN'in işe yaraması için herkese bu uygulamadan eklenen bir profil ver.
 
 ![Küçük görünüm](docs/tr-compact.png)
 
@@ -65,7 +72,7 @@ Uygulamanın sunucusu, kullanım ölçümü ya da reklamı yoktur, kendisi inter
 
 ## Bilmen gerekenler
 
-- **PIN gerçek güvenlik değildir.** Aynı Windows hesabını kullanan biri dosyalara yine ulaşabilir. Gerçek ayrım için ayrı Windows hesapları kullan.
+- **PIN basit bir kilittir, gerçek güvenlik değildir.** Bir iş arkadaşının profilini yanlışlıkla ya da merakla açmasını önler. Aynı Windows hesabını kullanan biri dosyalara yine ulaşabilir. Gizli verilerle çalışıyorsan ayrı Windows hesapları kullan.
 - Claude'un bunun için resmi bir arayüzü yok. Claude güncellenince kota gösterimi ya da adlar bozulabilir.
 - Silinen profilin klasörü Geri Dönüşüm Kutusu'na taşınır. Uygulama kaldırılınca profillerin kalır.
 

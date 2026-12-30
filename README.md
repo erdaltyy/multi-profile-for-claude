@@ -2,7 +2,9 @@
 
 [Türkçe](README.tr.md)
 
-A small Windows tray app for people who share a PC. Everyone keeps their own Claude Desktop open at the same time, with their own sign-in, so nobody has to sign out.
+Separate Claude Desktop profiles for shared computers.
+
+In many workplaces people work in shifts and don't have a PC of their own. The same computer passes from one person to the next. This small Windows tray app gives each person a separate Claude profile with their own sign-in, chats and settings, so nobody has to sign out when the shift changes. Each profile can be locked with a PIN.
 
 > **Unofficial.** Made by Kodpen. Not made, endorsed or supported by Anthropic. Claude is a trademark of Anthropic.
 > Each person needs their own Claude account and should use only that account. You are responsible for following [Anthropic's terms](https://www.anthropic.com/legal/consumer-terms).
@@ -11,7 +13,9 @@ A small Windows tray app for people who share a PC. Everyone keeps their own Cla
 
 ## What it does
 
-- Opens several Claude Desktop profiles at once, each with separate sign-in, chats and Claude Code settings
+- Gives each person a separate profile, with its own sign-in, chats and Claude Code settings
+- Asks for a PIN, if you set one, when a closed profile is opened from this app
+- Can keep several profiles open at once, for example while shifts overlap
 - Shows each profile's 5-hour and weekly usage, when it resets, and the account's plan
 - Notifies you when a quota runs low or refills, and names a profile that still has room
 - Compact view with one line per profile
@@ -19,8 +23,11 @@ A small Windows tray app for people who share a PC. Everyone keeps their own Cla
 - Arranges open Claude windows side by side
 - Opens a profile with Ctrl+Alt+F1, F2…
 - If you allow it, puts the profile name on Claude's tray icon, window title and taskbar button
-- Optional PIN when a closed profile is opened from this app
 - English and Turkish
+
+## At the end of a shift
+
+Quit your Claude when you leave. The PIN is asked only when a profile is closed, not while its window is still open. If your profile is the Claude that is installed in Windows, it can also be opened from the Start menu, where no PIN is asked. For the PIN to be useful, give each person a profile added in this app.
 
 ![Compact view](docs/en-compact.png)
 
@@ -67,7 +74,7 @@ The app has no servers, analytics or ads, and makes no internet connections of i
 
 ## Good to know
 
-- **The PIN is not real security.** Anyone using the same Windows account can still reach the files. For real separation, use separate Windows accounts.
+- **The PIN is a simple lock, not real security.** It keeps a colleague from opening your profile by mistake or out of curiosity. Anyone using the same Windows account can still reach the files. If you work with confidential data, use separate Windows accounts.
 - Claude has no official interface for this. An update to Claude Desktop can break the usage display or the labels.
 - Deleting a profile moves its folder to the Recycle Bin. Uninstalling the app keeps your profiles.
 
